@@ -2,4 +2,4 @@ Hello my friend, I am a software engineer actually working with logistic mesh sy
 
 As both a scientist and an engineer, I believe in the power of the community to build better and safer things, sharing knowledge is the best way to improve it.
 
-[Website](https://ronalddpinho.com/) **-** [Bsky](https://bsky.app/profile/ronalddpinho.com)
+[Website](https://ronalddpinho.com/) - [LinkedIn](https://linkedin.com/in/ronalddpinho) - [Bsky](https://bsky.app/profile/ronalddpinho.com)
