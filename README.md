@@ -1,51 +1,5 @@
+Hello my friend, I am a software engineer actually working with logistic mesh systems at Mercado Libre. Also, I'm a master in computer science and independent research metaheuristics, specially evolutionary algorithms for combinatorial optimization problems.
 
-<!-- [![LinkedIn](https://img.shields.io/badge/-Ronaldd%20Pinho-0A66C2?style=for-the-badge&logo=Linkedin&logoColor=white)](https://linkedin.com/in/ronalddpinho)
-[![Instagram](https://img.shields.io/badge/-@ronalddpinho-E4405F?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/ronalddpinho)
-[![Codewars](https://www.codewars.com/users/rawka/badges/small)](https://www.codewars.com/users/rawka) -->
+As both a scientist and an engineer, I believe in the power of the community to build better and safer things, sharing knowledge is the best way to improve it.
 
-<!-- <div align="center">
-
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=rocuri&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&hide_title=true&line_height=30"
-    width="75%"
-  />
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com?user=ropinho&theme=default&hide_border=true&date_format=M%20j%5B%2C%20Y%5D"
-    alt="GitHub Streak"
-    width="75%"
-  />
-</div> -->
-
-<!-- <h2 style="padding:5px; margin-bottom:10px; border-bottom: 2px solid orangered; width: fit-content">
-  About me
-</h2> -->
-
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=5d5d5d&center=true&vCenter=true&width=520&lines=Programmer%2C+Scientist%2C+Engineer" alt="Typing SVG" />
-  </a>
-</div>
-
-<p>I am just a guy from the interior of the northern region of Brazil who loves programming, science, and technology. I am software engineer at <a href="https://mercadolivre.com.br">Mercado Libre</a> and a Master in computer science researching optimization algorithms in logistics and routing as a member of the <a href="http://laai.ufpa.br">LAAI</a> (Laboratory of Applied Artificial Intelligence) at <a href="https://portal.ufpa.br">Federal University of Pará</a>.</p>
-
-<p>I have a technical profile. I'm a C++ developer, Linux and open-source software enthusiastic, actually working with Golang for web services and, I have interests in mid-level languages.</p>
-
-<p>As both a developer and a scientist, I believe in the power of the community to build better and safer things, sharing knowledge is the best way to improve it.</p>
-
----
-
-<!--START_SECTION:waka-->
-
-```txt
-From: 21 March 2022 - To: 31 October 2026
-
-Total Time: 1,808 hrs 17 mins
-
-Go                         788 hrs 12 mins       ███████████░░░░░░░░░░░░░░   43.59 %
-Python                     245 hrs 6 mins        ███▒░░░░░░░░░░░░░░░░░░░░░   13.55 %
-Java                       181 hrs 13 mins       ██▓░░░░░░░░░░░░░░░░░░░░░░   10.02 %
-Vue.js                     120 hrs 46 mins       █▓░░░░░░░░░░░░░░░░░░░░░░░   06.68 %
-JavaScript                 78 hrs 26 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.34 %
-```
-
-<!--END_SECTION:waka-->
+[Website](https://ronalddpinho.com/) **-** [Bsky](https://bsky.app/profile/ronalddpinho.com)
